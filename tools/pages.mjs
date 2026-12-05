@@ -148,6 +148,13 @@ ${NAV.map(([href, text]) => `<a class="sc-header__link" href="${rel}${href}"${cu
 </div>
 </header>
 <main id="main">
+<aside class="sc-section" aria-label="Project status"><div class="sc-wrap">
+<div class="ds-alert"><div class="ds-alert__content">
+<p class="ds-alert__label">Note</p>
+<p class="ds-alert__title">Historical project</p>
+<p class="ds-alert__body">Maintenance ended on 5 December 2026. These examples and documentation remain available at the pinned design system version. Current work: <a class="ds-link" href="https://langspan.dev/">LangSpan</a> and <a class="ds-link" href="https://github.com/Langspan/skills">LangSpan Skills</a>.</p>
+</div></div>
+</div></aside>
 ${body}
 </main>
 <footer class="sc-footer">
