@@ -1,5 +1,7 @@
 # Botbench design system showcase
 
+> **Historical project — maintenance ended 5 December 2026.** This site preserves the design system's pinned examples and documentation. Current work continues in [LangSpan](https://langspan.dev/) and [LangSpan Skills](https://github.com/Langspan/skills).
+
 The website at https://botbenchhq.github.io/design-system-showcase/. It presents the [Botbench design system](https://github.com/botbenchhq/design-system): a closed vocabulary of tokens and components for interfaces that coding agents build, and the checker that holds an app to it.
 
 The site is static HTML, CSS and a little JavaScript, with no framework and no runtime dependency. It is built from a pinned release of the design system and stores none of it: every component, example, rule and token value on the pages is read from that release when the site is built.
